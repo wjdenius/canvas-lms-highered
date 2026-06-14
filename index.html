@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Canvas LMS Prototype</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <h1>EDU 3010 - LMS Prototype</h1>
+  <div class="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+</header>
+
+<nav class="sidebar">
+  <h2>Modules</h2>
+  <ul id="module-list"></ul>
+</nav>
+
+<main class="content">
+  <h2>Welcome</h2>
+  <p>This is a Canvas-style LMS simulation demonstrating instructional design and LMS competence.</p>
+</main>
+
+<nav class="sidebar" aria-label="Course Navigation">
+
+  <div class="role-selector">
+    <label for="role-switch">View As:</label>
+    <select id="role-switch">
+      <option value="student">Student</option>
+      <option value="instructor">Instructor</option>
+    </select>
+  </div>
+
+  <div id="student-nav">
+    <h2>Modules</h2>
+    <ul id="module-list"></ul>
+  </div>
+
+  <div id="instructor-nav" style="display:none;">
+    <h2>Instructor Tools</h2>
+
+    <ul>
+      <li><a href="instructor.html">📊 Analytics Dashboard</a></li>
+      <li><a href="#">📝 Gradebook (Coming Soon)</a></li>
+      <li><a href="#">📋 SpeedGrader (Coming Soon)</a></li>
+      <li><a href="#">👥 People (Coming Soon)</a></li>
+    </ul>
+  </div>
+
+</nav>
+
+</body>
+</html>
