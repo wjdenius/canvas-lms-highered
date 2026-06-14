@@ -1,0 +1,49 @@
+document.addEventListener("DOMContentLoaded", () => {
+
+  const roleSwitch = document.getElementById("role-switch");
+
+  if (!roleSwitch) return;
+
+  const savedRole =
+    localStorage.getItem("lmsRole") || "student";
+
+  roleSwitch.value = savedRole;
+
+  updateRoleView(savedRole);
+
+  roleSwitch.addEventListener("change", () => {
+
+    const selectedRole = roleSwitch.value;
+
+    localStorage.setItem(
+      "lmsRole",
+      selectedRole
+    );
+
+    updateRoleView(selectedRole);
+
+  });
+
+});
+
+function updateRoleView(role) {
+
+  const studentNav =
+    document.getElementById("student-nav");
+
+  const instructorNav =
+    document.getElementById("instructor-nav");
+
+  if (role === "instructor") {
+
+    studentNav.style.display = "none";
+    instructorNav.style.display = "block";
+
+  } else {
+
+    studentNav.style.display = "block";
+    instructorNav.style.display = "none";
+
+  }
+
+}
